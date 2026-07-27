@@ -1,4 +1,7 @@
-This should be the structure of these skills library, it is been shattered into 4 component
+**If ML required..**
+can go to the ML & data file for seeking the skills
+
+Structure of these skills library, it is been shattered into 4 component
 
 ```bash
 skills/
