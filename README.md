@@ -1,14 +1,16 @@
 This should be the structure of these skills library, it is been shattered into 4 component
 
-``bash
+```bash
 skills/
 │   Frontend
+|
 ├── ui-design-system.md
 ├── responsive-design.md
 ├── frontend-accessibility.md
 ├── frontend-feature-pattern.md
 |
 |   API
+|
 ├── backend-api-pattern.md
 ├── api-contract.md
 ├── api-security.md
@@ -25,4 +27,4 @@ skills/
 ├── documentation.md
 └── project-onboarding.md
 
-``
+```
